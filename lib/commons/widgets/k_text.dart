@@ -7,6 +7,8 @@ class KText extends StatelessWidget {
   final FontWeight fontWeight;
   final Color color;
   final TextAlign textAlign;
+  final int? maxLines;
+  final TextOverflow? textOverflow;
 
   const KText({
     super.key,
@@ -15,6 +17,8 @@ class KText extends StatelessWidget {
     required this.fontWeight,
     required this.color,
     required this.textAlign,
+    this.maxLines,
+    this.textOverflow,
   });
 
   @override
@@ -22,6 +26,9 @@ class KText extends StatelessWidget {
     return Text(
       text,
       textAlign: textAlign,
+      softWrap: true,
+      maxLines: maxLines,
+      overflow: textOverflow,
       style: GoogleFonts.montserrat(
         color: color,
         fontSize: fontSize,

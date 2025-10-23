@@ -27,4 +27,7 @@ class AppAssetsConstants {
 
   static const String chef = "assets/icon/svg/chef.svg";
 
+  static const String noodles = "assets/images/svg/noodles.svg";
+
+
 }

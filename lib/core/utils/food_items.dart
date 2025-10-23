@@ -1,11 +1,14 @@
+import 'package:scode_test_app/core/model/editor_choice_model.dart';
 import 'package:scode_test_app/core/model/food_card_model.dart';
+import 'package:scode_test_app/features/search/presentation/widgets/editor_choice_food_card.dart';
 
 List<FoodCardModel> foodCardModelList = [
   FoodCardModel(
     foodName: "Avocado Toast",
     foodDescription:
-    "Whole-grain toast topped with smashed avocado and a sprinkle of chili flakes.",
-    foodImage: "https://images.unsplash.com/photo-1551183053-bf91a1d81141",
+        "Whole-grain toast topped with smashed avocado and a sprinkle of chili flakes.",
+    foodImage:
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
     carbsAmount: "28g",
     proteinsAmount: "6g",
     kcalAmount: "250 kcal",
@@ -15,8 +18,9 @@ List<FoodCardModel> foodCardModelList = [
   FoodCardModel(
     foodName: "Grilled Chicken Salad",
     foodDescription:
-    "Fresh greens with grilled chicken, cherry tomatoes, and a light dressing.",
-    foodImage: "https://images.unsplash.com/photo-1562967916-eb82221dfb36",
+        "Fresh greens with grilled chicken, cherry tomatoes, and a light dressing.",
+    foodImage:
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
     carbsAmount: "10g",
     proteinsAmount: "35g",
     kcalAmount: "320 kcal",
@@ -26,8 +30,9 @@ List<FoodCardModel> foodCardModelList = [
   FoodCardModel(
     foodName: "Berry Smoothie Bowl",
     foodDescription:
-    "A blend of berries topped with granola, coconut flakes, and chia seeds.",
-    foodImage: "https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea",
+        "A blend of berries topped with granola, coconut flakes, and chia seeds.",
+    foodImage:
+        "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
     carbsAmount: "42g",
     proteinsAmount: "7g",
     kcalAmount: "290 kcal",
@@ -37,7 +42,56 @@ List<FoodCardModel> foodCardModelList = [
   FoodCardModel(
     foodName: "Omelette",
     foodDescription: "Fluffy omelette with spinach, mushrooms, and cheese.",
-    foodImage: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f",
+    foodImage:
+        "https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838",
+    carbsAmount: "3g",
+    proteinsAmount: "18g",
+    kcalAmount: "210 kcal",
+    fatsAmount: "14g",
+    time: "07:30 AM",
+  ),
+
+  FoodCardModel(
+    foodName: "Avocado Toast",
+    foodDescription:
+        "Whole-grain toast topped with smashed avocado and a sprinkle of chili flakes.",
+    foodImage:
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
+    carbsAmount: "28g",
+    proteinsAmount: "6g",
+    kcalAmount: "250 kcal",
+    fatsAmount: "12g",
+    time: "08:00 AM",
+  ),
+  FoodCardModel(
+    foodName: "Grilled Chicken Salad",
+    foodDescription:
+        "Fresh greens with grilled chicken, cherry tomatoes, and a light dressing.",
+    foodImage:
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
+    carbsAmount: "10g",
+    proteinsAmount: "35g",
+    kcalAmount: "320 kcal",
+    fatsAmount: "8g",
+    time: "12:30 PM",
+  ),
+  FoodCardModel(
+    foodName: "Berry Smoothie Bowl",
+    foodDescription:
+        "A blend of berries topped with granola, coconut flakes, and chia seeds.",
+    foodImage:
+        "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
+    carbsAmount: "42g",
+    proteinsAmount: "7g",
+    kcalAmount: "290 kcal",
+    fatsAmount: "6g",
+    time: "09:00 AM",
+  ),
+  FoodCardModel(
+    foodName: "Omelette",
+    foodDescription: "Fluffy omelette with spinach, mushrooms, and cheese.",
+    foodImage:
+        "https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838",
     carbsAmount: "3g",
     proteinsAmount: "18g",
     kcalAmount: "210 kcal",
@@ -45,76 +99,170 @@ List<FoodCardModel> foodCardModelList = [
     time: "07:30 AM",
   ),
   FoodCardModel(
-    foodName: "Pancakes with Berries",
-    foodDescription: "Soft pancakes topped with maple syrup and fresh berries.",
-    foodImage: "https://images.unsplash.com/photo-1587731506511-64e25e97d36b",
-    carbsAmount: "55g",
-    proteinsAmount: "9g",
-    kcalAmount: "370 kcal",
-    fatsAmount: "11g",
-    time: "08:30 AM",
-  ),
-  FoodCardModel(
-    foodName: "Vegan Buddha Bowl",
+    foodName: "Avocado Toast",
     foodDescription:
-    "A colorful bowl with quinoa, roasted veggies, chickpeas, and tahini sauce.",
-    foodImage: "https://images.unsplash.com/photo-1552332386-f8dd00dc2f85",
-    carbsAmount: "45g",
-    proteinsAmount: "12g",
-    kcalAmount: "410 kcal",
-    fatsAmount: "10g",
-    time: "01:00 PM",
+        "Whole-grain toast topped with smashed avocado and a sprinkle of chili flakes.",
+    foodImage:
+        "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=687",
+    carbsAmount: "28g",
+    proteinsAmount: "6g",
+    kcalAmount: "250 kcal",
+    fatsAmount: "12g",
+    time: "08:00 AM",
   ),
   FoodCardModel(
-    foodName: "Peanut Butter Oatmeal",
-    foodDescription: "Creamy oats with peanut butter, banana, and chia seeds.",
-    foodImage: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd",
-    carbsAmount: "39g",
-    proteinsAmount: "11g",
-    kcalAmount: "330 kcal",
-    fatsAmount: "9g",
-    time: "07:45 AM",
-  ),
-  FoodCardModel(
-    foodName: "Greek Yogurt Parfait",
-    foodDescription: "Layers of Greek yogurt, granola, and mixed berries.",
-    foodImage: "https://images.unsplash.com/photo-1498837167922-ddd27525d352",
-    carbsAmount: "25g",
-    proteinsAmount: "15g",
-    kcalAmount: "280 kcal",
-    fatsAmount: "5g",
-    time: "09:30 AM",
-  ),
-  FoodCardModel(
-    foodName: "Grilled Salmon",
+    foodName: "Grilled Chicken Salad",
     foodDescription:
-    "Salmon fillet grilled with lemon and herbs served with steamed veggies.",
-    foodImage: "https://images.unsplash.com/photo-1604909053195-3f62c79c74ab",
-    carbsAmount: "6g",
-    proteinsAmount: "32g",
-    kcalAmount: "360 kcal",
-    fatsAmount: "15g",
-    time: "07:00 PM",
+        "Fresh greens with grilled chicken, cherry tomatoes, and a light dressing.",
+    foodImage:
+        "https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
+    carbsAmount: "10g",
+    proteinsAmount: "35g",
+    kcalAmount: "320 kcal",
+    fatsAmount: "8g",
+    time: "12:30 PM",
   ),
   FoodCardModel(
-    foodName: "Chicken Wrap",
+    foodName: "Berry Smoothie Bowl",
     foodDescription:
-    "Whole wheat wrap stuffed with grilled chicken, lettuce, and sauce.",
-    foodImage: "https://images.unsplash.com/photo-1625943535078-b1a5cf44335a",
-    carbsAmount: "38g",
-    proteinsAmount: "20g",
-    kcalAmount: "340 kcal",
-    fatsAmount: "9g",
-    time: "12:00 PM",
+        "A blend of berries topped with granola, coconut flakes, and chia seeds.",
+    foodImage:
+        "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470",
+    carbsAmount: "42g",
+    proteinsAmount: "7g",
+    kcalAmount: "290 kcal",
+    fatsAmount: "6g",
+    time: "09:00 AM",
   ),
   FoodCardModel(
-    foodName: "Fruit Salad",
-    foodDescription: "A refreshing mix of seasonal fruits with honey drizzle.",
-    foodImage: "https://images.unsplash.com/photo-1572448862528-9d8e9a54ef1d",
-    carbsAmount: "35g",
-    proteinsAmount: "3g",
-    kcalAmount: "190 kcal",
-    fatsAmount: "2g",
-    time: "10:00 AM",
+    foodName: "Omelette",
+    foodDescription: "Fluffy omelette with spinach, mushrooms, and cheese.",
+    foodImage:
+        "https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838",
+    carbsAmount: "3g",
+    proteinsAmount: "18g",
+    kcalAmount: "210 kcal",
+    fatsAmount: "14g",
+    time: "07:30 AM",
+  ),
+];
+
+List<EditorChoiceModel> editorChoiceList = [
+  EditorChoiceModel(
+    foodName: 'Margherita Pizza',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838',
+    personName: 'Chef Marco Rossi',
+    personImageUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2',
+  ),
+  EditorChoiceModel(
+    foodName: 'Sushi Platter',
+    foodImage:
+        'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Aiko Tanaka',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'Grilled Salmon',
+    foodImage:
+        'https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=749',
+    personName: 'Chef Liam Cooper',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde',
+  ),
+  EditorChoiceModel(
+    foodName: 'Vegan Buddha Bowl',
+    foodImage:
+        'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470',
+    personName: 'Chef Maya Patel',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'French Croissant',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1673580742890-4af144293960?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Pierre Laurent',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
+  ),
+  EditorChoiceModel(
+    foodName: 'Margherita Pizza',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838',
+    personName: 'Chef Marco Rossi',
+    personImageUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2',
+  ),
+  EditorChoiceModel(
+    foodName: 'Sushi Platter',
+    foodImage:
+        'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Aiko Tanaka',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'Grilled Salmon',
+    foodImage:
+        'https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=749',
+    personName: 'Chef Liam Cooper',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde',
+  ),
+  EditorChoiceModel(
+    foodName: 'Vegan Buddha Bowl',
+    foodImage:
+        'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470',
+    personName: 'Chef Maya Patel',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'French Croissant',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1673580742890-4af144293960?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Pierre Laurent',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
+  ),
+  EditorChoiceModel(
+    foodName: 'Margherita Pizza',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1670601440146-3b33dfcd7e17?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1838',
+    personName: 'Chef Marco Rossi',
+    personImageUrl: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2',
+  ),
+  EditorChoiceModel(
+    foodName: 'Sushi Platter',
+    foodImage:
+        'https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Aiko Tanaka',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'Grilled Salmon',
+    foodImage:
+        'https://images.unsplash.com/photo-1484723091739-30a097e8f929?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=749',
+    personName: 'Chef Liam Cooper',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde',
+  ),
+  EditorChoiceModel(
+    foodName: 'Vegan Buddha Bowl',
+    foodImage:
+        'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1470',
+    personName: 'Chef Maya Patel',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e',
+  ),
+  EditorChoiceModel(
+    foodName: 'French Croissant',
+    foodImage:
+        'https://plus.unsplash.com/premium_photo-1673580742890-4af144293960?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=764',
+    personName: 'Chef Pierre Laurent',
+    personImageUrl:
+        'https://images.unsplash.com/photo-1534528741775-53994a69daeb',
   ),
 ];
